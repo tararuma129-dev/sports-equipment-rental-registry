@@ -1,0 +1,1 @@
+# sports-equipment-rental-registry
